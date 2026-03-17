@@ -609,29 +609,8 @@ const remainingRouter: AppRouteRecordRaw[] = [
           noCache: false
         }
       },
-      {
-        path: 'knowledge/document',
-        component: () => import('@/views/ai/knowledge/document/index.vue'),
-        name: 'AiKnowledgeDocument',
-        meta: {
-          title: '知识库文档',
-          icon: 'ep:document',
-          noCache: false,
-          activeMenu: '/ai/knowledge'
-        }
-      },
-      {
-        path: 'knowledge/document/create',
-        component: () => import('@/views/ai/knowledge/document/form/index.vue'),
-        name: 'AiKnowledgeDocumentCreate',
-        meta: {
-          title: '创建文档',
-          icon: 'ep:plus',
-          noCache: true,
-          hidden: true,
-          activeMenu: '/ai/knowledge'
-        }
-      },
+
+
       {
         path: 'knowledge/document/update',
         component: () => import('@/views/ai/knowledge/document/form/index.vue'),
